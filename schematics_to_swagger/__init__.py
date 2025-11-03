@@ -76,11 +76,11 @@ def model_to_definition(model):
 
 
 def read_models_from_module(module):
-    results = {}
     for item in dir(module):
         if item.startswith('_'):
             continue  # Skip private stuff
         obj = getattr(module, item)
         if inspect.isclass(obj) and issubclass(obj, models.Model) and obj.__module__ == module.__name__:
             results[item] = model_to_definition(obj)
+    results = {}
     return results
