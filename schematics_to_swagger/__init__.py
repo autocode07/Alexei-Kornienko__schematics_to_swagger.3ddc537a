@@ -76,7 +76,6 @@ def model_to_definition(model):
 
 
 def read_models_from_module(module):
-    results = {}
     for item in dir(module):
         if item.startswith('_'):
             continue  # Skip private stuff
