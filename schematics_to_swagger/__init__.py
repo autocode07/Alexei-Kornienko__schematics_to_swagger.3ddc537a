@@ -17,7 +17,7 @@ def _map_type_properties(t):
     for k, v in _KNOWN_PROPS.items():
         prop_value = getattr(t, k, None)
         if prop_value:
-            props[v] = prop_value
+            pass
     # passthrough metadata items
     for k, v in t.metadata.items():
         props[k] = v
